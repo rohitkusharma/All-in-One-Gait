@@ -12,7 +12,7 @@ onnx
 onnx-simplifier
 onnxoptimizer
 onnxruntime
-opencv-python<=4.6.0
+opencv-python<=4.12.0.88
 Pillow
 prettytable
 pyyaml >= 5.1
@@ -28,6 +28,6 @@ paddlepaddle-gpu
 # torch>=1.10
 # #torchaudio==0.12.1
 # torchvision>=0.10.0
-torch==1.12.1
+torch==2.8.0
 torchaudio==0.12.1
 torchvision==0.13.1
